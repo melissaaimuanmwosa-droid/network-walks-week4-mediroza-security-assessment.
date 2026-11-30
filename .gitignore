@@ -1,0 +1,7 @@
+# Keep sensitive source material out of Git
+*.sql
+*.db
+*.sqlite
+*.pdf
+*.txt
+.env
